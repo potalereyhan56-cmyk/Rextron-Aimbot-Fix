@@ -1,5 +1,5 @@
 {
-  "remarks": "REXTRON-LOCKED",
+  "remarks": "Rextron-LOCKED",
   "inbounds": [
     {
       "tag": "socks",
@@ -43,12 +43,12 @@
       "settings": {
         "servers": [
           {
-            "address": "2.25.5.142",
+            "address": "187.53.108.158",
             "port": 8443,
             "users": [
               {
-                "user": "AMHK-02AA-68DA-2DB4",
-                "pass": "AMHK-02AA-68DA-2DB4"
+                "user": "AMHK-6F0E-5913-FF89",
+                "pass": "AMHK-6F0E-5913-FF89"
               }
             ]
           }
